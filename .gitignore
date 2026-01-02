@@ -1,0 +1,67 @@
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Unit test / coverage / typecheck / lint caches
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# Conda environments
+# (Common conventions: keep envs out of the repo.)
+# ------------------------------------------------------------
+.env/
+env/
+venv/
+.venv/
+conda-env/
+
+# Conda metadata/cache (sometimes appears if people "conda init" in-repo)
+.conda/
+.condarc
+
+# ------------------------------------------------------------
+# SageMath
+# ------------------------------------------------------------
+# Sage often generates Python from .sage
+*.sage.py
+*.sage.pyc
+
+# Sage/Notebook local working dirs (rare, but safe)
+.sage/
+.sagemath/
+
+# ------------------------------------------------------------
+# OS / editor junk
+# ------------------------------------------------------------
+*~
+.DS_Store
+Thumbs.db
+
+# ------------------------------------------------------------
+# Logs / temporary files
+# ------------------------------------------------------------
+*.log
+*.tmp
+*.swp
+*.swo
